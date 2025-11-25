@@ -1,0 +1,10 @@
+Sidebar roles config remains:
+- POS ['admin','cashier','owner']
+- Menu ['admin','owner']
+- Inventory ['admin','cashier','owner']
+- Reports ['admin','owner']
+- Profit Analysis ['owner']
+- Users ['owner']
+- System Settings ['owner']
+- Settings ['admin','cashier','owner']
+- 
